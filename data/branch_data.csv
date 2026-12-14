@@ -1,0 +1,521 @@
+visit_id,timestamp,branch_id,customer_id,customer_tier,service_category,digitally_resolvable,appointment_booked,staff_on_duty,wait_time_mins,service_duration_mins,feedback_rating,feedback_comment
+VIS_0001,2026-12-01T09:00:00,BR_03,CUST_160,VIP,ACCOUNT_ENQUIRY,True,True,6,14,6,4,Quick teller service and clear queue display.
+VIS_0002,2026-12-01T09:00:00,BR_01,CUST_032,VIP,KYC_UPDATE,True,False,6,20,14,4,Used the digital self-service option and saved a long wait.
+VIS_0003,2026-12-01T09:30:00,BR_01,CUST_078,REGULAR,PASSBOOK_CHEQUE,True,False,4,40,8,3,Too many people waiting just for passbook printing.
+VIS_0004,2026-12-01T09:30:00,BR_02,CUST_120,SENIOR,CASH_DEPOSIT_WITHDRAWAL,False,False,6,13,4,4,Clean branch and polite counter staff.
+VIS_0005,2026-12-01T09:30:00,BR_01,CUST_084,REGULAR,LOAN_WEALTH,False,False,6,26,15,3,Too many people waiting just for passbook printing.
+VIS_0006,2026-12-01T10:00:00,BR_01,CUST_179,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,7,17,2,4,Quick teller service and clear queue display.
+VIS_0007,2026-12-01T10:00:00,BR_02,CUST_101,REGULAR,PASSBOOK_CHEQUE,True,False,8,8,6,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0008,2026-12-01T10:00:00,BR_01,CUST_146,SENIOR,KYC_UPDATE,False,False,4,36,11,1,Priority desk had a 25 minute wait for loan documentation.
+VIS_0009,2026-12-01T10:30:00,BR_02,CUST_060,REGULAR,PASSBOOK_CHEQUE,True,False,6,14,5,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0010,2026-12-01T10:30:00,BR_01,CUST_150,REGULAR,PASSBOOK_CHEQUE,True,False,7,24,8,3,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0011,2026-12-01T11:00:00,BR_02,CUST_062,SENIOR,CASH_DEPOSIT_WITHDRAWAL,False,True,7,3,6,5,Priority loan advisor was helpful and well prepared.
+VIS_0012,2026-12-01T11:00:00,BR_01,CUST_189,REGULAR,PASSBOOK_CHEQUE,True,True,5,23,5,2,Too many people waiting just for passbook printing.
+VIS_0013,2026-12-01T11:30:00,BR_03,CUST_016,SENIOR,PASSBOOK_CHEQUE,True,False,6,18,3,4,Quick teller service and clear queue display.
+VIS_0014,2026-12-01T11:30:00,BR_01,CUST_176,SENIOR,KYC_UPDATE,True,False,7,23,6,2,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0015,2026-12-01T12:00:00,BR_01,CUST_101,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,4,30,6,2,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0016,2026-12-01T12:00:00,BR_01,CUST_117,REGULAR,PASSBOOK_CHEQUE,True,False,5,31,4,2,Had to wait 40 minutes just to update my phone number.
+VIS_0017,2026-12-01T12:00:00,BR_03,CUST_215,REGULAR,ACCOUNT_ENQUIRY,True,False,6,20,6,3,Had to wait 40 minutes just to update my phone number.
+VIS_0018,2026-12-01T12:30:00,BR_01,CUST_046,REGULAR,KYC_UPDATE,True,False,4,36,10,3,Priority desk had a 25 minute wait for loan documentation.
+VIS_0019,2026-12-01T12:30:00,BR_02,CUST_051,REGULAR,PASSBOOK_CHEQUE,True,False,4,19,8,2,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0020,2026-12-01T12:30:00,BR_03,CUST_051,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,4,37,7,1,Priority desk had a 25 minute wait for loan documentation.
+VIS_0021,2026-12-01T13:00:00,BR_02,CUST_080,REGULAR,LOAN_WEALTH,False,False,7,10,21,4,Clean branch and polite counter staff.
+VIS_0022,2026-12-01T13:00:00,BR_01,CUST_201,REGULAR,PASSBOOK_CHEQUE,True,False,5,44,5,1,Only one counter open during lunch rush and queue barely moved.
+VIS_0023,2026-12-01T14:30:00,BR_01,CUST_193,REGULAR,LOAN_WEALTH,False,False,4,58,16,2,Priority desk had a 25 minute wait for loan documentation.
+VIS_0024,2026-12-01T14:30:00,BR_03,CUST_020,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,5,27,5,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0025,2026-12-01T14:30:00,BR_01,CUST_240,REGULAR,LOAN_WEALTH,False,True,4,36,25,1,Priority desk had a 25 minute wait for loan documentation.
+VIS_0026,2026-12-01T14:30:00,BR_01,CUST_108,REGULAR,KYC_UPDATE,True,False,7,30,6,2,Had to wait 40 minutes just to update my phone number.
+VIS_0027,2026-12-01T15:00:00,BR_01,CUST_006,SENIOR,ACCOUNT_ENQUIRY,True,False,4,38,6,1,Too many people waiting just for passbook printing.
+VIS_0028,2026-12-01T15:30:00,BR_01,CUST_099,REGULAR,ACCOUNT_ENQUIRY,True,True,7,10,4,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0029,2026-12-01T15:30:00,BR_01,CUST_233,SENIOR,KYC_UPDATE,True,False,4,34,10,1,Only one counter open during lunch rush and queue barely moved.
+VIS_0030,2026-12-01T16:00:00,BR_02,CUST_191,REGULAR,ACCOUNT_ENQUIRY,True,False,8,3,3,5,Clean branch and polite counter staff.
+VIS_0031,2026-12-01T16:00:00,BR_01,CUST_016,VIP,LOAN_WEALTH,False,True,5,26,13,3,Had to wait 40 minutes just to update my phone number.
+VIS_0032,2026-12-01T16:30:00,BR_02,CUST_094,REGULAR,ACCOUNT_ENQUIRY,True,True,8,6,4,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0033,2026-12-01T16:30:00,BR_01,CUST_111,REGULAR,KYC_UPDATE,False,False,4,50,12,3,Only one counter open during lunch rush and queue barely moved.
+VIS_0034,2026-12-01T16:30:00,BR_01,CUST_145,SENIOR,LOAN_WEALTH,False,True,4,25,18,4,Quick teller service and clear queue display.
+VIS_0035,2026-12-02T09:00:00,BR_01,CUST_160,SENIOR,FRAUD_DISPUTE,False,True,5,26,12,3,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0036,2026-12-02T09:00:00,BR_01,CUST_188,REGULAR,ACCOUNT_ENQUIRY,True,False,6,23,3,4,Clean branch and polite counter staff.
+VIS_0037,2026-12-02T09:00:00,BR_01,CUST_222,REGULAR,ACCOUNT_ENQUIRY,True,False,4,34,9,2,Had to wait 40 minutes just to update my phone number.
+VIS_0038,2026-12-02T09:00:00,BR_03,CUST_015,REGULAR,KYC_UPDATE,False,False,6,16,14,3,Too many people waiting just for passbook printing.
+VIS_0039,2026-12-02T09:30:00,BR_01,CUST_160,SENIOR,LOAN_WEALTH,False,False,6,22,13,4,Priority loan advisor was helpful and well prepared.
+VIS_0040,2026-12-02T09:30:00,BR_02,CUST_138,REGULAR,ACCOUNT_ENQUIRY,True,False,8,5,3,5,Priority loan advisor was helpful and well prepared.
+VIS_0041,2026-12-02T09:30:00,BR_01,CUST_152,REGULAR,KYC_UPDATE,True,False,6,24,8,3,Too many people waiting just for passbook printing.
+VIS_0042,2026-12-02T10:00:00,BR_02,CUST_123,REGULAR,PASSBOOK_CHEQUE,True,False,5,4,5,5,Used the digital self-service option and saved a long wait.
+VIS_0043,2026-12-02T10:00:00,BR_02,CUST_208,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,True,7,7,2,5,Priority loan advisor was helpful and well prepared.
+VIS_0044,2026-12-02T10:00:00,BR_02,CUST_221,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,5,11,6,4,Quick teller service and clear queue display.
+VIS_0045,2026-12-02T10:30:00,BR_01,CUST_219,REGULAR,PASSBOOK_CHEQUE,True,True,5,24,3,3,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0046,2026-12-02T11:30:00,BR_01,CUST_037,SENIOR,FRAUD_DISPUTE,False,True,6,19,10,3,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0047,2026-12-02T11:30:00,BR_02,CUST_169,REGULAR,PASSBOOK_CHEQUE,True,False,7,7,4,5,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0048,2026-12-02T11:30:00,BR_02,CUST_075,REGULAR,PASSBOOK_CHEQUE,True,True,6,3,6,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0049,2026-12-02T12:00:00,BR_01,CUST_035,REGULAR,PASSBOOK_CHEQUE,True,False,4,35,8,1,Only one counter open during lunch rush and queue barely moved.
+VIS_0050,2026-12-02T12:00:00,BR_01,CUST_178,REGULAR,KYC_UPDATE,False,False,4,47,6,1,Priority desk had a 25 minute wait for loan documentation.
+VIS_0051,2026-12-02T12:30:00,BR_03,CUST_181,VIP,ACCOUNT_ENQUIRY,True,True,5,21,4,3,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0052,2026-12-02T12:30:00,BR_03,CUST_120,REGULAR,ACCOUNT_ENQUIRY,True,False,5,19,4,2,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0053,2026-12-02T12:30:00,BR_01,CUST_070,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,True,7,10,3,5,Clean branch and polite counter staff.
+VIS_0054,2026-12-02T12:30:00,BR_01,CUST_071,SENIOR,PASSBOOK_CHEQUE,True,True,7,12,5,4,Clean branch and polite counter staff.
+VIS_0055,2026-12-02T12:30:00,BR_01,CUST_050,REGULAR,KYC_UPDATE,True,True,6,10,7,5,Quick teller service and clear queue display.
+VIS_0056,2026-12-02T13:00:00,BR_03,CUST_016,VIP,ACCOUNT_ENQUIRY,True,False,5,25,9,2,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0057,2026-12-02T13:00:00,BR_01,CUST_014,SENIOR,CASH_DEPOSIT_WITHDRAWAL,False,False,6,34,2,1,Only one counter open during lunch rush and queue barely moved.
+VIS_0058,2026-12-02T13:30:00,BR_01,CUST_248,REGULAR,FRAUD_DISPUTE,False,False,5,48,22,1,Too many people waiting just for passbook printing.
+VIS_0059,2026-12-02T13:30:00,BR_01,CUST_073,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,4,58,5,3,Routine cheque book and address update visitors blocked the main line.
+VIS_0060,2026-12-02T14:00:00,BR_02,CUST_106,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,8,11,3,4,Clean branch and polite counter staff.
+VIS_0061,2026-12-02T14:00:00,BR_03,CUST_172,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,True,4,23,2,3,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0062,2026-12-02T14:30:00,BR_01,CUST_240,REGULAR,PASSBOOK_CHEQUE,True,False,4,54,4,1,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0063,2026-12-02T14:30:00,BR_01,CUST_032,REGULAR,ACCOUNT_ENQUIRY,True,True,5,29,5,2,Too many people waiting just for passbook printing.
+VIS_0064,2026-12-02T15:00:00,BR_03,CUST_188,VIP,FRAUD_DISPUTE,False,False,4,29,15,2,Routine cheque book and address update visitors blocked the main line.
+VIS_0065,2026-12-02T15:00:00,BR_01,CUST_124,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,6,22,6,2,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0066,2026-12-02T15:00:00,BR_03,CUST_227,REGULAR,KYC_UPDATE,True,False,4,21,7,4,Priority loan advisor was helpful and well prepared.
+VIS_0067,2026-12-02T15:30:00,BR_03,CUST_125,REGULAR,FRAUD_DISPUTE,False,False,5,18,16,3,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0068,2026-12-02T16:00:00,BR_02,CUST_153,REGULAR,PASSBOOK_CHEQUE,True,False,6,10,7,5,Clean branch and polite counter staff.
+VIS_0069,2026-12-02T16:30:00,BR_01,CUST_109,REGULAR,KYC_UPDATE,True,True,7,25,9,2,Only one counter open during lunch rush and queue barely moved.
+VIS_0070,2026-12-02T16:30:00,BR_02,CUST_214,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,True,5,5,7,5,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0071,2026-12-02T16:30:00,BR_03,CUST_167,SENIOR,KYC_UPDATE,True,False,6,21,8,2,Routine cheque book and address update visitors blocked the main line.
+VIS_0072,2026-12-02T16:30:00,BR_03,CUST_132,REGULAR,KYC_UPDATE,True,True,5,19,9,3,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0073,2026-12-02T16:30:00,BR_02,CUST_091,VIP,CASH_DEPOSIT_WITHDRAWAL,False,False,8,5,7,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0074,2026-12-03T09:00:00,BR_03,CUST_222,REGULAR,PASSBOOK_CHEQUE,True,False,5,23,5,2,Priority desk had a 25 minute wait for loan documentation.
+VIS_0075,2026-12-03T09:00:00,BR_02,CUST_119,REGULAR,FRAUD_DISPUTE,False,False,8,3,16,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0076,2026-12-03T09:00:00,BR_03,CUST_111,VIP,PASSBOOK_CHEQUE,True,False,4,18,7,3,Routine cheque book and address update visitors blocked the main line.
+VIS_0077,2026-12-03T09:30:00,BR_01,CUST_019,SENIOR,ACCOUNT_ENQUIRY,True,True,4,39,7,1,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0078,2026-12-03T09:30:00,BR_01,CUST_076,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,4,40,5,1,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0079,2026-12-03T09:30:00,BR_01,CUST_246,REGULAR,LOAN_WEALTH,False,False,4,39,22,1,Routine cheque book and address update visitors blocked the main line.
+VIS_0080,2026-12-03T10:00:00,BR_01,CUST_238,REGULAR,ACCOUNT_ENQUIRY,True,False,7,21,4,4,Clean branch and polite counter staff.
+VIS_0081,2026-12-03T10:00:00,BR_02,CUST_222,REGULAR,PASSBOOK_CHEQUE,True,False,7,9,3,5,Priority loan advisor was helpful and well prepared.
+VIS_0082,2026-12-03T10:30:00,BR_03,CUST_152,REGULAR,PASSBOOK_CHEQUE,True,False,5,19,8,3,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0083,2026-12-03T10:30:00,BR_01,CUST_125,REGULAR,PASSBOOK_CHEQUE,True,False,7,18,8,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0084,2026-12-03T10:30:00,BR_03,CUST_032,SENIOR,PASSBOOK_CHEQUE,True,True,4,22,4,2,Had to wait 40 minutes just to update my phone number.
+VIS_0085,2026-12-03T11:00:00,BR_03,CUST_158,SENIOR,CASH_DEPOSIT_WITHDRAWAL,False,False,6,16,2,4,Quick teller service and clear queue display.
+VIS_0086,2026-12-03T11:30:00,BR_01,CUST_210,REGULAR,ACCOUNT_ENQUIRY,True,False,4,37,6,1,Only one counter open during lunch rush and queue barely moved.
+VIS_0087,2026-12-03T11:30:00,BR_01,CUST_120,REGULAR,ACCOUNT_ENQUIRY,True,False,7,21,7,3,Had to wait 40 minutes just to update my phone number.
+VIS_0088,2026-12-03T11:30:00,BR_03,CUST_115,SENIOR,KYC_UPDATE,True,False,4,36,9,1,Only one counter open during lunch rush and queue barely moved.
+VIS_0089,2026-12-03T12:00:00,BR_02,CUST_236,REGULAR,KYC_UPDATE,False,False,4,18,12,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0090,2026-12-03T12:00:00,BR_01,CUST_071,REGULAR,LOAN_WEALTH,False,False,4,34,16,1,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0091,2026-12-03T12:00:00,BR_01,CUST_126,REGULAR,ACCOUNT_ENQUIRY,True,False,4,46,4,1,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0092,2026-12-03T12:30:00,BR_01,CUST_061,REGULAR,KYC_UPDATE,True,False,6,24,12,3,Only one counter open during lunch rush and queue barely moved.
+VIS_0093,2026-12-03T12:30:00,BR_01,CUST_191,SENIOR,KYC_UPDATE,True,False,7,24,10,3,Only one counter open during lunch rush and queue barely moved.
+VIS_0094,2026-12-03T12:30:00,BR_01,CUST_081,REGULAR,ACCOUNT_ENQUIRY,True,False,6,27,8,3,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0095,2026-12-03T12:30:00,BR_01,CUST_062,REGULAR,LOAN_WEALTH,False,False,6,24,22,4,Used the digital self-service option and saved a long wait.
+VIS_0096,2026-12-03T13:00:00,BR_01,CUST_212,REGULAR,ACCOUNT_ENQUIRY,True,False,5,41,3,1,Only one counter open during lunch rush and queue barely moved.
+VIS_0097,2026-12-03T13:00:00,BR_02,CUST_163,VIP,PASSBOOK_CHEQUE,True,False,8,12,4,5,Quick teller service and clear queue display.
+VIS_0098,2026-12-03T13:00:00,BR_01,CUST_190,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,True,5,27,4,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0099,2026-12-03T13:30:00,BR_01,CUST_163,REGULAR,KYC_UPDATE,True,False,5,41,10,1,Too many people waiting just for passbook printing.
+VIS_0100,2026-12-03T13:30:00,BR_02,CUST_090,REGULAR,PASSBOOK_CHEQUE,True,False,8,12,3,5,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0101,2026-12-03T13:30:00,BR_01,CUST_208,REGULAR,KYC_UPDATE,True,True,5,36,9,3,Priority desk had a 25 minute wait for loan documentation.
+VIS_0102,2026-12-03T13:30:00,BR_03,CUST_239,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,True,6,15,5,2,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0103,2026-12-03T14:00:00,BR_03,CUST_185,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,4,35,3,2,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0104,2026-12-03T14:30:00,BR_01,CUST_232,REGULAR,PASSBOOK_CHEQUE,True,False,4,49,6,2,Only one counter open during lunch rush and queue barely moved.
+VIS_0105,2026-12-03T14:30:00,BR_01,CUST_179,REGULAR,KYC_UPDATE,True,False,7,29,13,1,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0106,2026-12-03T15:00:00,BR_01,CUST_145,REGULAR,ACCOUNT_ENQUIRY,True,False,4,37,8,2,Had to wait 40 minutes just to update my phone number.
+VIS_0107,2026-12-03T15:00:00,BR_02,CUST_217,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,True,7,6,3,5,Clean branch and polite counter staff.
+VIS_0108,2026-12-03T15:00:00,BR_03,CUST_119,VIP,KYC_UPDATE,True,True,6,13,7,5,Used the digital self-service option and saved a long wait.
+VIS_0109,2026-12-03T15:30:00,BR_03,CUST_134,VIP,ACCOUNT_ENQUIRY,True,True,6,16,3,4,Used the digital self-service option and saved a long wait.
+VIS_0110,2026-12-03T15:30:00,BR_02,CUST_214,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,5,8,4,5,Quick teller service and clear queue display.
+VIS_0111,2026-12-03T16:00:00,BR_01,CUST_018,REGULAR,PASSBOOK_CHEQUE,True,False,7,15,6,3,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0112,2026-12-03T16:00:00,BR_03,CUST_168,SENIOR,KYC_UPDATE,False,True,5,14,14,5,Clean branch and polite counter staff.
+VIS_0113,2026-12-03T16:00:00,BR_01,CUST_207,VIP,CASH_DEPOSIT_WITHDRAWAL,False,False,4,35,5,2,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0114,2026-12-04T09:00:00,BR_02,CUST_214,REGULAR,LOAN_WEALTH,False,False,5,3,13,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0115,2026-12-04T09:00:00,BR_01,CUST_032,VIP,ACCOUNT_ENQUIRY,True,False,4,38,6,1,Routine cheque book and address update visitors blocked the main line.
+VIS_0116,2026-12-04T09:00:00,BR_03,CUST_080,REGULAR,KYC_UPDATE,True,False,7,15,12,4,Priority loan advisor was helpful and well prepared.
+VIS_0117,2026-12-04T09:30:00,BR_03,CUST_092,REGULAR,PASSBOOK_CHEQUE,True,False,7,6,6,5,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0118,2026-12-04T09:30:00,BR_02,CUST_242,SENIOR,KYC_UPDATE,True,True,6,3,11,5,Quick teller service and clear queue display.
+VIS_0119,2026-12-04T09:30:00,BR_01,CUST_033,REGULAR,KYC_UPDATE,False,False,5,31,14,1,Too many people waiting just for passbook printing.
+VIS_0120,2026-12-04T10:00:00,BR_01,CUST_143,VIP,LOAN_WEALTH,False,False,6,31,23,3,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0121,2026-12-04T10:00:00,BR_02,CUST_098,SENIOR,PASSBOOK_CHEQUE,True,True,5,5,7,5,Used the digital self-service option and saved a long wait.
+VIS_0122,2026-12-04T10:00:00,BR_01,CUST_218,REGULAR,ACCOUNT_ENQUIRY,True,False,4,35,5,1,Routine cheque book and address update visitors blocked the main line.
+VIS_0123,2026-12-04T10:00:00,BR_01,CUST_142,REGULAR,KYC_UPDATE,True,False,6,27,7,4,Clean branch and polite counter staff.
+VIS_0124,2026-12-04T10:30:00,BR_02,CUST_232,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,True,8,3,6,4,Used the digital self-service option and saved a long wait.
+VIS_0125,2026-12-04T11:00:00,BR_03,CUST_084,REGULAR,KYC_UPDATE,True,True,4,15,14,3,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0126,2026-12-04T11:00:00,BR_01,CUST_110,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,5,29,4,1,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0127,2026-12-04T11:00:00,BR_02,CUST_001,SENIOR,KYC_UPDATE,True,False,7,9,8,5,Priority loan advisor was helpful and well prepared.
+VIS_0128,2026-12-04T11:30:00,BR_01,CUST_054,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,7,21,4,4,Clean branch and polite counter staff.
+VIS_0129,2026-12-04T11:30:00,BR_02,CUST_216,SENIOR,PASSBOOK_CHEQUE,True,False,4,13,4,4,Clean branch and polite counter staff.
+VIS_0130,2026-12-04T11:30:00,BR_02,CUST_044,REGULAR,KYC_UPDATE,True,False,7,10,10,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0131,2026-12-04T12:00:00,BR_03,CUST_084,REGULAR,KYC_UPDATE,False,False,7,13,13,5,Clean branch and polite counter staff.
+VIS_0132,2026-12-04T12:00:00,BR_01,CUST_092,SENIOR,LOAN_WEALTH,False,False,7,22,12,2,Too many people waiting just for passbook printing.
+VIS_0133,2026-12-04T12:00:00,BR_01,CUST_217,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,5,26,6,2,Only one counter open during lunch rush and queue barely moved.
+VIS_0134,2026-12-04T12:30:00,BR_03,CUST_109,SENIOR,PASSBOOK_CHEQUE,True,False,4,33,7,1,Routine cheque book and address update visitors blocked the main line.
+VIS_0135,2026-12-04T13:00:00,BR_03,CUST_126,SENIOR,KYC_UPDATE,True,False,7,20,12,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0136,2026-12-04T13:30:00,BR_01,CUST_102,REGULAR,LOAN_WEALTH,False,False,6,40,13,1,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0137,2026-12-04T14:00:00,BR_03,CUST_172,REGULAR,KYC_UPDATE,True,True,4,27,10,3,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0138,2026-12-04T14:00:00,BR_01,CUST_139,VIP,CASH_DEPOSIT_WITHDRAWAL,False,False,6,33,4,2,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0139,2026-12-04T14:00:00,BR_01,CUST_062,REGULAR,KYC_UPDATE,False,True,5,27,7,3,Priority desk had a 25 minute wait for loan documentation.
+VIS_0140,2026-12-04T14:00:00,BR_03,CUST_219,VIP,FRAUD_DISPUTE,False,False,4,30,16,2,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0141,2026-12-04T14:00:00,BR_03,CUST_202,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,6,34,4,1,Routine cheque book and address update visitors blocked the main line.
+VIS_0142,2026-12-04T14:00:00,BR_01,CUST_186,REGULAR,KYC_UPDATE,False,False,4,49,14,1,Only one counter open during lunch rush and queue barely moved.
+VIS_0143,2026-12-04T14:30:00,BR_01,CUST_179,REGULAR,FRAUD_DISPUTE,False,False,7,30,14,1,Routine cheque book and address update visitors blocked the main line.
+VIS_0144,2026-12-04T14:30:00,BR_01,CUST_096,REGULAR,KYC_UPDATE,False,True,4,43,8,1,Had to wait 40 minutes just to update my phone number.
+VIS_0145,2026-12-04T15:00:00,BR_01,CUST_002,SENIOR,LOAN_WEALTH,False,False,4,35,21,1,Too many people waiting just for passbook printing.
+VIS_0146,2026-12-04T15:00:00,BR_03,CUST_121,SENIOR,KYC_UPDATE,True,False,6,11,13,4,Quick teller service and clear queue display.
+VIS_0147,2026-12-04T15:30:00,BR_03,CUST_208,REGULAR,KYC_UPDATE,True,True,7,8,11,4,Quick teller service and clear queue display.
+VIS_0148,2026-12-04T15:30:00,BR_02,CUST_002,REGULAR,KYC_UPDATE,True,False,6,5,13,5,Clean branch and polite counter staff.
+VIS_0149,2026-12-04T16:00:00,BR_02,CUST_158,REGULAR,LOAN_WEALTH,False,True,5,13,17,4,Priority loan advisor was helpful and well prepared.
+VIS_0150,2026-12-04T16:00:00,BR_03,CUST_048,REGULAR,PASSBOOK_CHEQUE,True,True,4,17,5,3,Had to wait 40 minutes just to update my phone number.
+VIS_0151,2026-12-04T16:00:00,BR_02,CUST_042,REGULAR,ACCOUNT_ENQUIRY,True,False,6,3,8,4,Used the digital self-service option and saved a long wait.
+VIS_0152,2026-12-04T16:30:00,BR_03,CUST_179,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,6,7,6,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0153,2026-12-05T09:00:00,BR_01,CUST_172,VIP,FRAUD_DISPUTE,False,True,5,25,14,3,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0154,2026-12-05T09:30:00,BR_01,CUST_213,VIP,ACCOUNT_ENQUIRY,True,False,4,30,4,2,Too many people waiting just for passbook printing.
+VIS_0155,2026-12-05T10:00:00,BR_02,CUST_104,REGULAR,KYC_UPDATE,True,False,7,3,8,5,Used the digital self-service option and saved a long wait.
+VIS_0156,2026-12-05T10:00:00,BR_02,CUST_056,REGULAR,KYC_UPDATE,False,False,5,4,14,5,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0157,2026-12-05T10:00:00,BR_01,CUST_187,VIP,CASH_DEPOSIT_WITHDRAWAL,False,False,6,23,7,2,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0158,2026-12-05T10:00:00,BR_01,CUST_142,REGULAR,LOAN_WEALTH,False,True,6,19,24,2,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0159,2026-12-05T10:00:00,BR_01,CUST_203,SENIOR,PASSBOOK_CHEQUE,True,True,6,15,8,3,Had to wait 40 minutes just to update my phone number.
+VIS_0160,2026-12-05T10:00:00,BR_02,CUST_099,SENIOR,PASSBOOK_CHEQUE,True,True,5,3,7,4,Quick teller service and clear queue display.
+VIS_0161,2026-12-05T10:30:00,BR_01,CUST_170,SENIOR,PASSBOOK_CHEQUE,True,False,6,19,4,3,Had to wait 40 minutes just to update my phone number.
+VIS_0162,2026-12-05T10:30:00,BR_01,CUST_225,REGULAR,FRAUD_DISPUTE,False,False,4,41,19,2,Routine cheque book and address update visitors blocked the main line.
+VIS_0163,2026-12-05T11:00:00,BR_02,CUST_089,REGULAR,PASSBOOK_CHEQUE,True,True,6,6,7,5,Used the digital self-service option and saved a long wait.
+VIS_0164,2026-12-05T11:00:00,BR_01,CUST_238,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,4,32,3,1,Priority desk had a 25 minute wait for loan documentation.
+VIS_0165,2026-12-05T11:00:00,BR_03,CUST_053,REGULAR,KYC_UPDATE,True,True,6,13,14,5,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0166,2026-12-05T11:30:00,BR_01,CUST_001,REGULAR,KYC_UPDATE,True,True,6,13,10,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0167,2026-12-05T11:30:00,BR_02,CUST_213,REGULAR,PASSBOOK_CHEQUE,True,False,6,16,4,2,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0168,2026-12-05T11:30:00,BR_03,CUST_077,REGULAR,PASSBOOK_CHEQUE,True,False,4,25,7,3,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0169,2026-12-05T12:30:00,BR_01,CUST_208,REGULAR,KYC_UPDATE,True,False,7,17,12,4,Quick teller service and clear queue display.
+VIS_0170,2026-12-05T13:00:00,BR_01,CUST_113,REGULAR,PASSBOOK_CHEQUE,True,True,5,22,4,2,Only one counter open during lunch rush and queue barely moved.
+VIS_0171,2026-12-05T13:00:00,BR_01,CUST_045,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,7,28,4,1,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0172,2026-12-05T13:30:00,BR_01,CUST_131,SENIOR,KYC_UPDATE,True,False,5,40,9,1,Routine cheque book and address update visitors blocked the main line.
+VIS_0173,2026-12-05T13:30:00,BR_02,CUST_228,REGULAR,KYC_UPDATE,True,False,8,7,14,4,Clean branch and polite counter staff.
+VIS_0174,2026-12-05T13:30:00,BR_02,CUST_185,SENIOR,KYC_UPDATE,True,False,4,21,6,3,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0175,2026-12-05T13:30:00,BR_02,CUST_008,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,True,8,8,7,5,Clean branch and polite counter staff.
+VIS_0176,2026-12-05T14:00:00,BR_03,CUST_147,REGULAR,FRAUD_DISPUTE,False,False,7,16,17,3,Priority desk had a 25 minute wait for loan documentation.
+VIS_0177,2026-12-05T14:00:00,BR_03,CUST_109,REGULAR,LOAN_WEALTH,False,False,6,32,12,2,Priority desk had a 25 minute wait for loan documentation.
+VIS_0178,2026-12-05T14:00:00,BR_03,CUST_138,REGULAR,FRAUD_DISPUTE,False,False,7,19,19,2,Routine cheque book and address update visitors blocked the main line.
+VIS_0179,2026-12-05T14:30:00,BR_03,CUST_128,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,4,32,5,1,Had to wait 40 minutes just to update my phone number.
+VIS_0180,2026-12-05T14:30:00,BR_03,CUST_107,VIP,ACCOUNT_ENQUIRY,True,False,5,30,7,1,Routine cheque book and address update visitors blocked the main line.
+VIS_0181,2026-12-05T14:30:00,BR_01,CUST_230,REGULAR,KYC_UPDATE,True,False,4,45,9,1,Priority desk had a 25 minute wait for loan documentation.
+VIS_0182,2026-12-05T14:30:00,BR_02,CUST_187,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,5,14,5,5,Clean branch and polite counter staff.
+VIS_0183,2026-12-05T15:00:00,BR_01,CUST_086,SENIOR,KYC_UPDATE,True,False,4,37,9,1,Priority desk had a 25 minute wait for loan documentation.
+VIS_0184,2026-12-05T15:00:00,BR_01,CUST_119,REGULAR,ACCOUNT_ENQUIRY,True,False,5,28,9,1,Priority desk had a 25 minute wait for loan documentation.
+VIS_0185,2026-12-05T15:00:00,BR_03,CUST_121,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,5,21,6,3,Too many people waiting just for passbook printing.
+VIS_0186,2026-12-05T16:00:00,BR_01,CUST_027,SENIOR,KYC_UPDATE,False,False,6,22,14,4,Quick teller service and clear queue display.
+VIS_0187,2026-12-06T09:00:00,BR_01,CUST_245,REGULAR,ACCOUNT_ENQUIRY,True,False,4,42,7,1,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0188,2026-12-06T09:30:00,BR_01,CUST_217,REGULAR,ACCOUNT_ENQUIRY,True,False,4,32,5,1,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0189,2026-12-06T09:30:00,BR_01,CUST_113,REGULAR,LOAN_WEALTH,False,True,7,17,12,3,Priority desk had a 25 minute wait for loan documentation.
+VIS_0190,2026-12-06T09:30:00,BR_03,CUST_081,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,7,15,2,2,Priority desk had a 25 minute wait for loan documentation.
+VIS_0191,2026-12-06T09:30:00,BR_02,CUST_153,SENIOR,LOAN_WEALTH,False,False,8,8,21,4,Clean branch and polite counter staff.
+VIS_0192,2026-12-06T09:30:00,BR_02,CUST_220,REGULAR,KYC_UPDATE,True,False,5,6,14,5,Used the digital self-service option and saved a long wait.
+VIS_0193,2026-12-06T09:30:00,BR_03,CUST_105,SENIOR,ACCOUNT_ENQUIRY,True,False,4,25,4,3,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0194,2026-12-06T09:30:00,BR_01,CUST_038,REGULAR,ACCOUNT_ENQUIRY,True,False,7,21,5,3,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0195,2026-12-06T09:30:00,BR_01,CUST_092,VIP,PASSBOOK_CHEQUE,True,False,6,22,3,3,Too many people waiting just for passbook printing.
+VIS_0196,2026-12-06T10:00:00,BR_01,CUST_101,SENIOR,ACCOUNT_ENQUIRY,True,False,5,30,6,1,Routine cheque book and address update visitors blocked the main line.
+VIS_0197,2026-12-06T10:30:00,BR_03,CUST_134,SENIOR,ACCOUNT_ENQUIRY,True,False,5,26,7,2,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0198,2026-12-06T10:30:00,BR_02,CUST_189,REGULAR,ACCOUNT_ENQUIRY,True,True,7,9,6,5,Quick teller service and clear queue display.
+VIS_0199,2026-12-06T10:30:00,BR_02,CUST_069,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,6,13,3,5,Used the digital self-service option and saved a long wait.
+VIS_0200,2026-12-06T11:00:00,BR_03,CUST_026,VIP,ACCOUNT_ENQUIRY,True,False,5,22,6,2,Had to wait 40 minutes just to update my phone number.
+VIS_0201,2026-12-06T11:00:00,BR_01,CUST_031,REGULAR,KYC_UPDATE,True,False,5,30,14,1,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0202,2026-12-06T11:00:00,BR_01,CUST_152,REGULAR,PASSBOOK_CHEQUE,True,False,6,25,6,3,Priority desk had a 25 minute wait for loan documentation.
+VIS_0203,2026-12-06T11:00:00,BR_03,CUST_219,REGULAR,KYC_UPDATE,True,True,7,12,7,4,Priority loan advisor was helpful and well prepared.
+VIS_0204,2026-12-06T11:30:00,BR_01,CUST_075,REGULAR,PASSBOOK_CHEQUE,True,False,5,32,3,2,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0205,2026-12-06T11:30:00,BR_01,CUST_235,REGULAR,PASSBOOK_CHEQUE,True,False,4,30,3,1,Had to wait 40 minutes just to update my phone number.
+VIS_0206,2026-12-06T12:00:00,BR_01,CUST_137,REGULAR,ACCOUNT_ENQUIRY,True,False,5,31,6,2,Too many people waiting just for passbook printing.
+VIS_0207,2026-12-06T12:00:00,BR_01,CUST_017,REGULAR,ACCOUNT_ENQUIRY,True,False,6,28,8,2,Priority desk had a 25 minute wait for loan documentation.
+VIS_0208,2026-12-06T12:30:00,BR_01,CUST_168,REGULAR,KYC_UPDATE,True,False,7,19,6,4,Priority loan advisor was helpful and well prepared.
+VIS_0209,2026-12-06T12:30:00,BR_01,CUST_197,REGULAR,LOAN_WEALTH,False,False,4,37,17,1,Only one counter open during lunch rush and queue barely moved.
+VIS_0210,2026-12-06T13:00:00,BR_01,CUST_119,REGULAR,PASSBOOK_CHEQUE,True,False,4,58,7,1,Had to wait 40 minutes just to update my phone number.
+VIS_0211,2026-12-06T13:00:00,BR_01,CUST_063,REGULAR,PASSBOOK_CHEQUE,True,False,6,40,7,2,Too many people waiting just for passbook printing.
+VIS_0212,2026-12-06T13:30:00,BR_01,CUST_209,REGULAR,PASSBOOK_CHEQUE,True,False,6,39,3,3,Routine cheque book and address update visitors blocked the main line.
+VIS_0213,2026-12-06T13:30:00,BR_03,CUST_082,REGULAR,ACCOUNT_ENQUIRY,True,False,4,30,5,1,Priority desk had a 25 minute wait for loan documentation.
+VIS_0214,2026-12-06T13:30:00,BR_01,CUST_070,REGULAR,PASSBOOK_CHEQUE,True,True,6,32,4,1,Priority desk had a 25 minute wait for loan documentation.
+VIS_0215,2026-12-06T13:30:00,BR_01,CUST_114,REGULAR,ACCOUNT_ENQUIRY,True,True,5,40,7,1,Too many people waiting just for passbook printing.
+VIS_0216,2026-12-06T13:30:00,BR_01,CUST_069,REGULAR,PASSBOOK_CHEQUE,True,False,4,50,5,2,Too many people waiting just for passbook printing.
+VIS_0217,2026-12-06T14:00:00,BR_01,CUST_210,SENIOR,FRAUD_DISPUTE,False,False,5,35,21,1,Too many people waiting just for passbook printing.
+VIS_0218,2026-12-06T14:00:00,BR_01,CUST_157,REGULAR,KYC_UPDATE,True,False,6,33,10,2,Priority desk had a 25 minute wait for loan documentation.
+VIS_0219,2026-12-06T14:00:00,BR_01,CUST_229,REGULAR,KYC_UPDATE,True,False,6,41,6,3,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0220,2026-12-06T14:30:00,BR_01,CUST_066,REGULAR,KYC_UPDATE,False,False,6,26,14,2,Only one counter open during lunch rush and queue barely moved.
+VIS_0221,2026-12-06T15:30:00,BR_01,CUST_184,SENIOR,PASSBOOK_CHEQUE,True,False,7,22,7,2,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0222,2026-12-06T15:30:00,BR_03,CUST_131,VIP,PASSBOOK_CHEQUE,True,True,6,14,6,5,Priority loan advisor was helpful and well prepared.
+VIS_0223,2026-12-06T16:00:00,BR_01,CUST_071,REGULAR,LOAN_WEALTH,False,True,7,18,22,2,Priority desk had a 25 minute wait for loan documentation.
+VIS_0224,2026-12-06T16:00:00,BR_01,CUST_167,REGULAR,PASSBOOK_CHEQUE,True,False,4,52,4,2,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0225,2026-12-06T16:00:00,BR_01,CUST_099,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,7,15,5,3,Priority desk had a 25 minute wait for loan documentation.
+VIS_0226,2026-12-06T16:00:00,BR_01,CUST_112,REGULAR,PASSBOOK_CHEQUE,True,False,5,27,8,4,Priority loan advisor was helpful and well prepared.
+VIS_0227,2026-12-07T09:00:00,BR_02,CUST_022,REGULAR,PASSBOOK_CHEQUE,True,False,5,10,6,5,Used the digital self-service option and saved a long wait.
+VIS_0228,2026-12-07T09:00:00,BR_01,CUST_065,REGULAR,KYC_UPDATE,True,False,7,25,8,4,Clean branch and polite counter staff.
+VIS_0229,2026-12-07T09:00:00,BR_03,CUST_020,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,5,26,2,4,Clean branch and polite counter staff.
+VIS_0230,2026-12-07T09:30:00,BR_02,CUST_195,REGULAR,LOAN_WEALTH,False,False,6,8,17,4,Clean branch and polite counter staff.
+VIS_0231,2026-12-07T10:00:00,BR_03,CUST_167,VIP,PASSBOOK_CHEQUE,True,True,5,20,3,2,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0232,2026-12-07T10:00:00,BR_02,CUST_151,REGULAR,PASSBOOK_CHEQUE,True,False,8,8,3,4,Priority loan advisor was helpful and well prepared.
+VIS_0233,2026-12-07T10:00:00,BR_01,CUST_214,VIP,FRAUD_DISPUTE,False,False,5,33,18,1,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0234,2026-12-07T10:00:00,BR_01,CUST_229,REGULAR,PASSBOOK_CHEQUE,True,False,6,28,5,3,Routine cheque book and address update visitors blocked the main line.
+VIS_0235,2026-12-07T10:00:00,BR_03,CUST_028,REGULAR,KYC_UPDATE,True,False,4,41,6,1,Priority desk had a 25 minute wait for loan documentation.
+VIS_0236,2026-12-07T10:30:00,BR_01,CUST_163,REGULAR,ACCOUNT_ENQUIRY,True,False,7,27,3,4,Quick teller service and clear queue display.
+VIS_0237,2026-12-07T10:30:00,BR_01,CUST_095,SENIOR,ACCOUNT_ENQUIRY,True,False,4,53,6,2,Had to wait 40 minutes just to update my phone number.
+VIS_0238,2026-12-07T10:30:00,BR_01,CUST_057,REGULAR,KYC_UPDATE,True,True,4,49,12,3,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0239,2026-12-07T11:00:00,BR_03,CUST_067,SENIOR,LOAN_WEALTH,False,True,6,7,22,5,Priority loan advisor was helpful and well prepared.
+VIS_0240,2026-12-07T11:30:00,BR_02,CUST_032,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,8,8,5,5,Clean branch and polite counter staff.
+VIS_0241,2026-12-07T11:30:00,BR_03,CUST_192,REGULAR,ACCOUNT_ENQUIRY,True,False,4,33,3,2,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0242,2026-12-07T11:30:00,BR_03,CUST_173,REGULAR,PASSBOOK_CHEQUE,True,False,6,12,5,4,Quick teller service and clear queue display.
+VIS_0243,2026-12-07T12:30:00,BR_01,CUST_188,SENIOR,CASH_DEPOSIT_WITHDRAWAL,False,False,6,36,6,3,Only one counter open during lunch rush and queue barely moved.
+VIS_0244,2026-12-07T13:00:00,BR_03,CUST_139,REGULAR,KYC_UPDATE,True,True,4,34,6,3,Too many people waiting just for passbook printing.
+VIS_0245,2026-12-07T13:00:00,BR_03,CUST_182,SENIOR,ACCOUNT_ENQUIRY,True,False,6,32,8,3,Too many people waiting just for passbook printing.
+VIS_0246,2026-12-07T13:00:00,BR_01,CUST_224,REGULAR,ACCOUNT_ENQUIRY,True,True,5,57,7,2,Had to wait 40 minutes just to update my phone number.
+VIS_0247,2026-12-07T13:30:00,BR_03,CUST_182,SENIOR,ACCOUNT_ENQUIRY,True,False,5,42,8,1,Had to wait 40 minutes just to update my phone number.
+VIS_0248,2026-12-07T13:30:00,BR_01,CUST_057,REGULAR,PASSBOOK_CHEQUE,True,False,4,58,6,1,Priority desk had a 25 minute wait for loan documentation.
+VIS_0249,2026-12-07T14:00:00,BR_02,CUST_243,REGULAR,ACCOUNT_ENQUIRY,True,True,5,10,6,4,Quick teller service and clear queue display.
+VIS_0250,2026-12-07T14:30:00,BR_03,CUST_164,REGULAR,LOAN_WEALTH,False,True,6,15,18,2,Had to wait 40 minutes just to update my phone number.
+VIS_0251,2026-12-07T15:00:00,BR_01,CUST_085,REGULAR,PASSBOOK_CHEQUE,True,False,7,28,3,2,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0252,2026-12-07T15:00:00,BR_03,CUST_132,REGULAR,KYC_UPDATE,True,False,5,27,10,4,Priority loan advisor was helpful and well prepared.
+VIS_0253,2026-12-07T15:00:00,BR_01,CUST_150,VIP,PASSBOOK_CHEQUE,True,False,5,40,5,2,Routine cheque book and address update visitors blocked the main line.
+VIS_0254,2026-12-07T15:30:00,BR_01,CUST_130,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,6,32,5,2,Only one counter open during lunch rush and queue barely moved.
+VIS_0255,2026-12-07T16:00:00,BR_03,CUST_166,REGULAR,LOAN_WEALTH,False,False,7,21,14,3,Routine cheque book and address update visitors blocked the main line.
+VIS_0256,2026-12-07T16:00:00,BR_01,CUST_021,REGULAR,PASSBOOK_CHEQUE,True,False,7,30,3,2,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0257,2026-12-07T16:00:00,BR_03,CUST_135,REGULAR,ACCOUNT_ENQUIRY,True,True,7,11,9,5,Quick teller service and clear queue display.
+VIS_0258,2026-12-07T16:00:00,BR_01,CUST_130,SENIOR,PASSBOOK_CHEQUE,True,True,7,32,6,2,Only one counter open during lunch rush and queue barely moved.
+VIS_0259,2026-12-07T16:30:00,BR_03,CUST_129,REGULAR,ACCOUNT_ENQUIRY,True,True,6,17,4,4,Priority loan advisor was helpful and well prepared.
+VIS_0260,2026-12-07T16:30:00,BR_01,CUST_060,REGULAR,LOAN_WEALTH,False,True,6,21,24,3,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0261,2026-12-08T09:00:00,BR_03,CUST_220,REGULAR,KYC_UPDATE,True,True,4,18,14,3,Had to wait 40 minutes just to update my phone number.
+VIS_0262,2026-12-08T09:00:00,BR_03,CUST_105,REGULAR,PASSBOOK_CHEQUE,True,True,5,14,6,4,Clean branch and polite counter staff.
+VIS_0263,2026-12-08T09:00:00,BR_03,CUST_063,SENIOR,KYC_UPDATE,True,False,4,34,10,1,Too many people waiting just for passbook printing.
+VIS_0264,2026-12-08T09:30:00,BR_02,CUST_033,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,7,4,2,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0265,2026-12-08T10:00:00,BR_03,CUST_173,REGULAR,PASSBOOK_CHEQUE,True,False,4,21,5,3,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0266,2026-12-08T10:00:00,BR_02,CUST_118,REGULAR,KYC_UPDATE,False,False,8,8,6,5,Quick teller service and clear queue display.
+VIS_0267,2026-12-08T10:00:00,BR_01,CUST_135,REGULAR,KYC_UPDATE,True,False,4,35,11,1,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0268,2026-12-08T10:00:00,BR_02,CUST_170,REGULAR,PASSBOOK_CHEQUE,True,True,8,5,5,5,Quick teller service and clear queue display.
+VIS_0269,2026-12-08T11:00:00,BR_02,CUST_197,REGULAR,ACCOUNT_ENQUIRY,True,False,5,16,5,3,Too many people waiting just for passbook printing.
+VIS_0270,2026-12-08T11:00:00,BR_01,CUST_017,SENIOR,PASSBOOK_CHEQUE,True,False,6,21,6,4,Quick teller service and clear queue display.
+VIS_0271,2026-12-08T12:00:00,BR_01,CUST_106,REGULAR,KYC_UPDATE,False,False,4,36,10,2,Too many people waiting just for passbook printing.
+VIS_0272,2026-12-08T12:30:00,BR_01,CUST_143,REGULAR,LOAN_WEALTH,False,True,4,33,21,3,Too many people waiting just for passbook printing.
+VIS_0273,2026-12-08T12:30:00,BR_01,CUST_052,VIP,PASSBOOK_CHEQUE,True,False,4,46,3,2,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0274,2026-12-08T12:30:00,BR_02,CUST_153,VIP,ACCOUNT_ENQUIRY,True,False,6,3,9,4,Priority loan advisor was helpful and well prepared.
+VIS_0275,2026-12-08T13:00:00,BR_02,CUST_066,REGULAR,LOAN_WEALTH,False,True,7,3,25,4,Quick teller service and clear queue display.
+VIS_0276,2026-12-08T13:00:00,BR_01,CUST_208,REGULAR,ACCOUNT_ENQUIRY,True,False,5,46,8,1,Too many people waiting just for passbook printing.
+VIS_0277,2026-12-08T13:00:00,BR_01,CUST_144,REGULAR,KYC_UPDATE,True,False,6,34,9,1,Routine cheque book and address update visitors blocked the main line.
+VIS_0278,2026-12-08T13:00:00,BR_03,CUST_183,REGULAR,LOAN_WEALTH,False,True,4,34,24,1,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0279,2026-12-08T13:00:00,BR_03,CUST_204,VIP,KYC_UPDATE,True,False,5,25,8,3,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0280,2026-12-08T13:30:00,BR_02,CUST_039,REGULAR,PASSBOOK_CHEQUE,True,False,5,10,8,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0281,2026-12-08T13:30:00,BR_03,CUST_007,REGULAR,LOAN_WEALTH,False,True,5,11,15,5,Used the digital self-service option and saved a long wait.
+VIS_0282,2026-12-08T14:00:00,BR_03,CUST_027,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,7,17,7,4,Priority loan advisor was helpful and well prepared.
+VIS_0283,2026-12-08T14:30:00,BR_01,CUST_013,REGULAR,KYC_UPDATE,True,False,7,31,10,1,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0284,2026-12-08T14:30:00,BR_01,CUST_138,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,6,47,5,3,Only one counter open during lunch rush and queue barely moved.
+VIS_0285,2026-12-08T14:30:00,BR_02,CUST_014,VIP,KYC_UPDATE,True,True,7,12,10,5,Used the digital self-service option and saved a long wait.
+VIS_0286,2026-12-08T14:30:00,BR_01,CUST_185,REGULAR,KYC_UPDATE,True,False,7,26,13,3,Too many people waiting just for passbook printing.
+VIS_0287,2026-12-08T14:30:00,BR_03,CUST_113,REGULAR,LOAN_WEALTH,False,True,4,37,19,3,Only one counter open during lunch rush and queue barely moved.
+VIS_0288,2026-12-08T15:00:00,BR_03,CUST_217,SENIOR,KYC_UPDATE,True,False,6,18,9,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0289,2026-12-08T15:00:00,BR_03,CUST_059,REGULAR,KYC_UPDATE,False,True,4,21,12,3,Priority desk had a 25 minute wait for loan documentation.
+VIS_0290,2026-12-08T15:30:00,BR_02,CUST_209,REGULAR,ACCOUNT_ENQUIRY,True,False,8,10,3,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0291,2026-12-08T15:30:00,BR_02,CUST_019,REGULAR,PASSBOOK_CHEQUE,True,False,6,21,5,2,Too many people waiting just for passbook printing.
+VIS_0292,2026-12-08T15:30:00,BR_03,CUST_042,SENIOR,ACCOUNT_ENQUIRY,True,False,6,10,5,4,Used the digital self-service option and saved a long wait.
+VIS_0293,2026-12-08T16:00:00,BR_03,CUST_222,REGULAR,KYC_UPDATE,True,False,5,19,7,3,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0294,2026-12-09T09:30:00,BR_03,CUST_051,REGULAR,KYC_UPDATE,False,False,7,21,13,3,Had to wait 40 minutes just to update my phone number.
+VIS_0295,2026-12-09T09:30:00,BR_01,CUST_141,VIP,ACCOUNT_ENQUIRY,True,True,7,13,5,5,Clean branch and polite counter staff.
+VIS_0296,2026-12-09T09:30:00,BR_02,CUST_098,REGULAR,PASSBOOK_CHEQUE,True,False,7,8,7,4,Clean branch and polite counter staff.
+VIS_0297,2026-12-09T09:30:00,BR_01,CUST_155,REGULAR,PASSBOOK_CHEQUE,True,False,5,22,6,3,Had to wait 40 minutes just to update my phone number.
+VIS_0298,2026-12-09T09:30:00,BR_01,CUST_243,VIP,PASSBOOK_CHEQUE,True,True,5,17,4,4,Used the digital self-service option and saved a long wait.
+VIS_0299,2026-12-09T10:00:00,BR_01,CUST_027,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,4,44,3,1,Only one counter open during lunch rush and queue barely moved.
+VIS_0300,2026-12-09T10:00:00,BR_01,CUST_035,REGULAR,KYC_UPDATE,True,False,4,37,13,1,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0301,2026-12-09T10:00:00,BR_01,CUST_137,REGULAR,ACCOUNT_ENQUIRY,True,False,6,27,6,3,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0302,2026-12-09T10:30:00,BR_03,CUST_170,REGULAR,ACCOUNT_ENQUIRY,True,False,5,24,8,4,Used the digital self-service option and saved a long wait.
+VIS_0303,2026-12-09T10:30:00,BR_01,CUST_110,REGULAR,KYC_UPDATE,True,False,6,19,12,2,Too many people waiting just for passbook printing.
+VIS_0304,2026-12-09T11:00:00,BR_03,CUST_033,REGULAR,FRAUD_DISPUTE,False,False,4,29,22,1,Too many people waiting just for passbook printing.
+VIS_0305,2026-12-09T11:00:00,BR_01,CUST_204,SENIOR,PASSBOOK_CHEQUE,True,False,4,31,6,2,Priority desk had a 25 minute wait for loan documentation.
+VIS_0306,2026-12-09T11:00:00,BR_01,CUST_186,REGULAR,PASSBOOK_CHEQUE,True,False,5,22,8,3,Too many people waiting just for passbook printing.
+VIS_0307,2026-12-09T11:30:00,BR_01,CUST_086,VIP,CASH_DEPOSIT_WITHDRAWAL,False,False,5,29,4,2,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0308,2026-12-09T12:30:00,BR_02,CUST_133,REGULAR,ACCOUNT_ENQUIRY,True,True,8,5,7,5,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0309,2026-12-09T12:30:00,BR_03,CUST_085,REGULAR,KYC_UPDATE,False,False,4,26,6,2,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0310,2026-12-09T12:30:00,BR_02,CUST_041,REGULAR,PASSBOOK_CHEQUE,True,False,5,10,4,5,Quick teller service and clear queue display.
+VIS_0311,2026-12-09T13:00:00,BR_02,CUST_143,REGULAR,KYC_UPDATE,True,False,8,9,9,4,Used the digital self-service option and saved a long wait.
+VIS_0312,2026-12-09T13:00:00,BR_01,CUST_060,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,4,47,7,1,Had to wait 40 minutes just to update my phone number.
+VIS_0313,2026-12-09T13:00:00,BR_01,CUST_221,REGULAR,ACCOUNT_ENQUIRY,True,True,4,40,3,1,Only one counter open during lunch rush and queue barely moved.
+VIS_0314,2026-12-09T13:00:00,BR_01,CUST_230,VIP,PASSBOOK_CHEQUE,True,False,5,46,3,1,Had to wait 40 minutes just to update my phone number.
+VIS_0315,2026-12-09T13:30:00,BR_01,CUST_088,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,4,54,5,3,Too many people waiting just for passbook printing.
+VIS_0316,2026-12-09T13:30:00,BR_02,CUST_070,REGULAR,PASSBOOK_CHEQUE,True,False,5,22,3,2,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0317,2026-12-09T13:30:00,BR_03,CUST_056,REGULAR,PASSBOOK_CHEQUE,True,False,5,29,3,3,Routine cheque book and address update visitors blocked the main line.
+VIS_0318,2026-12-09T14:00:00,BR_03,CUST_199,REGULAR,PASSBOOK_CHEQUE,True,False,5,29,7,1,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0319,2026-12-09T14:00:00,BR_03,CUST_018,VIP,FRAUD_DISPUTE,False,False,5,28,21,1,Only one counter open during lunch rush and queue barely moved.
+VIS_0320,2026-12-09T14:00:00,BR_01,CUST_004,REGULAR,ACCOUNT_ENQUIRY,True,False,4,58,6,1,Priority desk had a 25 minute wait for loan documentation.
+VIS_0321,2026-12-09T14:30:00,BR_02,CUST_060,SENIOR,ACCOUNT_ENQUIRY,True,False,5,6,7,5,Priority loan advisor was helpful and well prepared.
+VIS_0322,2026-12-09T14:30:00,BR_01,CUST_011,REGULAR,KYC_UPDATE,True,False,4,53,14,2,Had to wait 40 minutes just to update my phone number.
+VIS_0323,2026-12-09T14:30:00,BR_02,CUST_205,REGULAR,PASSBOOK_CHEQUE,True,True,7,7,8,4,Clean branch and polite counter staff.
+VIS_0324,2026-12-09T14:30:00,BR_03,CUST_226,SENIOR,PASSBOOK_CHEQUE,True,False,5,34,6,3,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0325,2026-12-09T15:30:00,BR_02,CUST_108,SENIOR,PASSBOOK_CHEQUE,True,False,5,10,4,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0326,2026-12-09T15:30:00,BR_02,CUST_113,REGULAR,KYC_UPDATE,False,False,6,6,8,5,Used the digital self-service option and saved a long wait.
+VIS_0327,2026-12-09T15:30:00,BR_01,CUST_187,SENIOR,FRAUD_DISPUTE,False,False,4,35,12,1,Too many people waiting just for passbook printing.
+VIS_0328,2026-12-09T15:30:00,BR_01,CUST_106,REGULAR,ACCOUNT_ENQUIRY,True,False,5,28,7,1,Routine cheque book and address update visitors blocked the main line.
+VIS_0329,2026-12-09T16:00:00,BR_01,CUST_178,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,4,31,7,3,Only one counter open during lunch rush and queue barely moved.
+VIS_0330,2026-12-09T16:00:00,BR_02,CUST_031,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,8,9,4,4,Clean branch and polite counter staff.
+VIS_0331,2026-12-09T16:30:00,BR_01,CUST_050,REGULAR,KYC_UPDATE,True,False,5,21,6,2,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0332,2026-12-09T16:30:00,BR_01,CUST_153,REGULAR,PASSBOOK_CHEQUE,True,True,7,17,8,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0333,2026-12-10T09:00:00,BR_01,CUST_117,REGULAR,PASSBOOK_CHEQUE,True,False,6,23,3,3,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0334,2026-12-10T09:00:00,BR_01,CUST_077,REGULAR,PASSBOOK_CHEQUE,True,False,4,28,3,1,Had to wait 40 minutes just to update my phone number.
+VIS_0335,2026-12-10T09:30:00,BR_01,CUST_161,SENIOR,ACCOUNT_ENQUIRY,True,True,6,18,7,3,Only one counter open during lunch rush and queue barely moved.
+VIS_0336,2026-12-10T09:30:00,BR_03,CUST_039,REGULAR,ACCOUNT_ENQUIRY,True,False,5,21,3,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0337,2026-12-10T09:30:00,BR_01,CUST_233,REGULAR,KYC_UPDATE,True,False,7,17,6,3,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0338,2026-12-10T09:30:00,BR_03,CUST_041,REGULAR,ACCOUNT_ENQUIRY,True,True,5,12,8,5,Clean branch and polite counter staff.
+VIS_0339,2026-12-10T10:00:00,BR_02,CUST_061,SENIOR,CASH_DEPOSIT_WITHDRAWAL,False,True,5,10,6,5,Clean branch and polite counter staff.
+VIS_0340,2026-12-10T10:00:00,BR_01,CUST_167,REGULAR,ACCOUNT_ENQUIRY,True,False,4,48,5,1,Too many people waiting just for passbook printing.
+VIS_0341,2026-12-10T10:30:00,BR_01,CUST_134,REGULAR,ACCOUNT_ENQUIRY,True,False,4,36,4,1,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0342,2026-12-10T10:30:00,BR_02,CUST_015,REGULAR,LOAN_WEALTH,False,False,7,7,22,5,Quick teller service and clear queue display.
+VIS_0343,2026-12-10T11:00:00,BR_03,CUST_194,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,6,11,6,4,Quick teller service and clear queue display.
+VIS_0344,2026-12-10T11:00:00,BR_01,CUST_071,SENIOR,KYC_UPDATE,True,True,4,26,13,2,Too many people waiting just for passbook printing.
+VIS_0345,2026-12-10T11:00:00,BR_03,CUST_092,REGULAR,PASSBOOK_CHEQUE,True,True,7,12,7,5,Priority loan advisor was helpful and well prepared.
+VIS_0346,2026-12-10T11:00:00,BR_02,CUST_169,VIP,PASSBOOK_CHEQUE,True,True,8,3,6,4,Quick teller service and clear queue display.
+VIS_0347,2026-12-10T11:30:00,BR_01,CUST_110,VIP,PASSBOOK_CHEQUE,True,False,5,21,6,3,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0348,2026-12-10T11:30:00,BR_03,CUST_016,REGULAR,KYC_UPDATE,False,False,7,16,11,3,Too many people waiting just for passbook printing.
+VIS_0349,2026-12-10T12:30:00,BR_01,CUST_207,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,6,24,2,3,Only one counter open during lunch rush and queue barely moved.
+VIS_0350,2026-12-10T13:30:00,BR_03,CUST_190,SENIOR,LOAN_WEALTH,False,True,5,24,25,3,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0351,2026-12-10T13:30:00,BR_01,CUST_083,REGULAR,PASSBOOK_CHEQUE,True,False,4,54,3,1,Priority desk had a 25 minute wait for loan documentation.
+VIS_0352,2026-12-10T13:30:00,BR_01,CUST_156,SENIOR,ACCOUNT_ENQUIRY,True,True,5,33,5,2,Priority desk had a 25 minute wait for loan documentation.
+VIS_0353,2026-12-10T14:00:00,BR_01,CUST_152,SENIOR,KYC_UPDATE,True,False,4,49,11,1,Only one counter open during lunch rush and queue barely moved.
+VIS_0354,2026-12-10T14:00:00,BR_01,CUST_158,SENIOR,CASH_DEPOSIT_WITHDRAWAL,False,True,5,32,2,1,Too many people waiting just for passbook printing.
+VIS_0355,2026-12-10T14:30:00,BR_02,CUST_114,VIP,LOAN_WEALTH,False,False,7,11,12,5,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0356,2026-12-10T14:30:00,BR_03,CUST_026,REGULAR,PASSBOOK_CHEQUE,True,True,6,16,5,3,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0357,2026-12-10T15:00:00,BR_01,CUST_029,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,6,30,6,1,Priority desk had a 25 minute wait for loan documentation.
+VIS_0358,2026-12-10T15:00:00,BR_02,CUST_062,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,6,10,4,4,Clean branch and polite counter staff.
+VIS_0359,2026-12-10T15:30:00,BR_03,CUST_225,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,5,16,4,2,Priority desk had a 25 minute wait for loan documentation.
+VIS_0360,2026-12-10T15:30:00,BR_01,CUST_174,REGULAR,ACCOUNT_ENQUIRY,True,False,4,33,7,1,Too many people waiting just for passbook printing.
+VIS_0361,2026-12-10T15:30:00,BR_03,CUST_186,SENIOR,ACCOUNT_ENQUIRY,True,False,6,11,5,4,Used the digital self-service option and saved a long wait.
+VIS_0362,2026-12-10T16:00:00,BR_02,CUST_072,SENIOR,KYC_UPDATE,True,True,6,8,13,5,Quick teller service and clear queue display.
+VIS_0363,2026-12-10T16:00:00,BR_01,CUST_193,SENIOR,KYC_UPDATE,False,True,6,25,11,4,Quick teller service and clear queue display.
+VIS_0364,2026-12-10T16:30:00,BR_01,CUST_018,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,6,27,2,4,Quick teller service and clear queue display.
+VIS_0365,2026-12-11T09:00:00,BR_02,CUST_110,REGULAR,PASSBOOK_CHEQUE,True,False,6,5,8,5,Clean branch and polite counter staff.
+VIS_0366,2026-12-11T09:00:00,BR_02,CUST_070,VIP,ACCOUNT_ENQUIRY,True,False,5,12,4,5,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0367,2026-12-11T09:00:00,BR_01,CUST_044,REGULAR,KYC_UPDATE,True,True,6,17,14,4,Used the digital self-service option and saved a long wait.
+VIS_0368,2026-12-11T09:30:00,BR_01,CUST_087,REGULAR,ACCOUNT_ENQUIRY,True,False,5,24,9,2,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0369,2026-12-11T10:00:00,BR_01,CUST_120,SENIOR,FRAUD_DISPUTE,False,True,7,16,16,3,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0370,2026-12-11T10:00:00,BR_01,CUST_190,REGULAR,FRAUD_DISPUTE,False,False,7,24,13,2,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0371,2026-12-11T10:00:00,BR_01,CUST_215,REGULAR,PASSBOOK_CHEQUE,True,False,4,37,6,2,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0372,2026-12-11T10:30:00,BR_02,CUST_055,REGULAR,PASSBOOK_CHEQUE,True,False,7,9,4,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0373,2026-12-11T10:30:00,BR_01,CUST_103,REGULAR,ACCOUNT_ENQUIRY,True,False,5,30,4,1,Only one counter open during lunch rush and queue barely moved.
+VIS_0374,2026-12-11T11:00:00,BR_03,CUST_067,REGULAR,PASSBOOK_CHEQUE,True,False,7,13,4,5,Used the digital self-service option and saved a long wait.
+VIS_0375,2026-12-11T11:00:00,BR_03,CUST_130,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,4,31,5,1,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0376,2026-12-11T11:00:00,BR_03,CUST_202,REGULAR,ACCOUNT_ENQUIRY,True,False,7,10,6,5,Used the digital self-service option and saved a long wait.
+VIS_0377,2026-12-11T11:00:00,BR_03,CUST_123,REGULAR,PASSBOOK_CHEQUE,True,False,4,22,5,4,Clean branch and polite counter staff.
+VIS_0378,2026-12-11T11:30:00,BR_01,CUST_231,REGULAR,FRAUD_DISPUTE,False,False,6,25,17,2,Priority desk had a 25 minute wait for loan documentation.
+VIS_0379,2026-12-11T11:30:00,BR_03,CUST_198,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,True,4,24,6,4,Quick teller service and clear queue display.
+VIS_0380,2026-12-11T12:00:00,BR_01,CUST_029,REGULAR,LOAN_WEALTH,False,True,5,29,25,1,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0381,2026-12-11T12:00:00,BR_01,CUST_042,REGULAR,PASSBOOK_CHEQUE,True,False,6,19,3,3,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0382,2026-12-11T12:00:00,BR_02,CUST_209,REGULAR,KYC_UPDATE,True,False,8,9,9,4,Used the digital self-service option and saved a long wait.
+VIS_0383,2026-12-11T12:30:00,BR_01,CUST_018,REGULAR,KYC_UPDATE,False,False,5,32,13,2,Routine cheque book and address update visitors blocked the main line.
+VIS_0384,2026-12-11T12:30:00,BR_02,CUST_240,SENIOR,CASH_DEPOSIT_WITHDRAWAL,False,False,8,3,5,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0385,2026-12-11T13:00:00,BR_01,CUST_248,SENIOR,FRAUD_DISPUTE,False,False,6,40,19,2,Priority desk had a 25 minute wait for loan documentation.
+VIS_0386,2026-12-11T13:00:00,BR_03,CUST_009,REGULAR,KYC_UPDATE,True,False,4,40,8,2,Had to wait 40 minutes just to update my phone number.
+VIS_0387,2026-12-11T14:00:00,BR_02,CUST_036,REGULAR,PASSBOOK_CHEQUE,True,True,5,16,6,3,Routine cheque book and address update visitors blocked the main line.
+VIS_0388,2026-12-11T14:30:00,BR_01,CUST_177,REGULAR,LOAN_WEALTH,False,False,6,50,22,1,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0389,2026-12-11T14:30:00,BR_03,CUST_025,REGULAR,PASSBOOK_CHEQUE,True,False,4,34,8,3,Had to wait 40 minutes just to update my phone number.
+VIS_0390,2026-12-11T14:30:00,BR_02,CUST_122,REGULAR,KYC_UPDATE,False,True,5,7,8,5,Priority loan advisor was helpful and well prepared.
+VIS_0391,2026-12-11T14:30:00,BR_01,CUST_192,VIP,CASH_DEPOSIT_WITHDRAWAL,False,True,5,28,2,1,Routine cheque book and address update visitors blocked the main line.
+VIS_0392,2026-12-11T15:00:00,BR_01,CUST_147,SENIOR,ACCOUNT_ENQUIRY,True,False,4,42,5,2,Had to wait 40 minutes just to update my phone number.
+VIS_0393,2026-12-11T15:00:00,BR_03,CUST_146,REGULAR,ACCOUNT_ENQUIRY,True,False,4,23,3,4,Clean branch and polite counter staff.
+VIS_0394,2026-12-11T15:00:00,BR_01,CUST_021,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,True,5,15,6,4,Priority loan advisor was helpful and well prepared.
+VIS_0395,2026-12-11T15:30:00,BR_01,CUST_147,REGULAR,ACCOUNT_ENQUIRY,True,False,7,26,6,3,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0396,2026-12-11T15:30:00,BR_03,CUST_212,REGULAR,PASSBOOK_CHEQUE,True,True,5,22,5,3,Too many people waiting just for passbook printing.
+VIS_0397,2026-12-11T15:30:00,BR_03,CUST_226,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,7,13,4,5,Used the digital self-service option and saved a long wait.
+VIS_0398,2026-12-11T16:00:00,BR_02,CUST_183,REGULAR,PASSBOOK_CHEQUE,True,True,6,7,4,5,Priority loan advisor was helpful and well prepared.
+VIS_0399,2026-12-11T16:00:00,BR_01,CUST_097,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,4,32,3,1,Too many people waiting just for passbook printing.
+VIS_0400,2026-12-11T16:30:00,BR_01,CUST_223,REGULAR,KYC_UPDATE,True,False,7,18,6,3,Too many people waiting just for passbook printing.
+VIS_0401,2026-12-11T16:30:00,BR_03,CUST_108,VIP,PASSBOOK_CHEQUE,True,False,5,19,7,4,Quick teller service and clear queue display.
+VIS_0402,2026-12-12T09:00:00,BR_01,CUST_247,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,5,31,5,1,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0403,2026-12-12T10:00:00,BR_02,CUST_203,REGULAR,LOAN_WEALTH,False,True,5,3,15,4,Used the digital self-service option and saved a long wait.
+VIS_0404,2026-12-12T10:00:00,BR_02,CUST_045,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,True,7,4,7,5,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0405,2026-12-12T10:00:00,BR_03,CUST_005,REGULAR,PASSBOOK_CHEQUE,True,True,5,16,4,3,Had to wait 40 minutes just to update my phone number.
+VIS_0406,2026-12-12T10:00:00,BR_01,CUST_107,VIP,KYC_UPDATE,True,False,7,22,8,3,Too many people waiting just for passbook printing.
+VIS_0407,2026-12-12T10:30:00,BR_03,CUST_100,REGULAR,KYC_UPDATE,False,False,6,28,8,2,Routine cheque book and address update visitors blocked the main line.
+VIS_0408,2026-12-12T10:30:00,BR_01,CUST_108,REGULAR,PASSBOOK_CHEQUE,True,False,5,32,5,2,Priority desk had a 25 minute wait for loan documentation.
+VIS_0409,2026-12-12T10:30:00,BR_03,CUST_156,SENIOR,CASH_DEPOSIT_WITHDRAWAL,False,False,4,33,5,3,Priority desk had a 25 minute wait for loan documentation.
+VIS_0410,2026-12-12T10:30:00,BR_03,CUST_221,REGULAR,PASSBOOK_CHEQUE,True,False,5,26,4,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0411,2026-12-12T10:30:00,BR_01,CUST_104,REGULAR,PASSBOOK_CHEQUE,True,False,6,27,7,4,Clean branch and polite counter staff.
+VIS_0412,2026-12-12T11:00:00,BR_03,CUST_133,VIP,ACCOUNT_ENQUIRY,True,False,5,14,6,5,Clean branch and polite counter staff.
+VIS_0413,2026-12-12T11:30:00,BR_01,CUST_017,VIP,PASSBOOK_CHEQUE,True,False,4,42,6,2,Had to wait 40 minutes just to update my phone number.
+VIS_0414,2026-12-12T11:30:00,BR_02,CUST_004,REGULAR,FRAUD_DISPUTE,False,False,7,8,18,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0415,2026-12-12T11:30:00,BR_01,CUST_083,REGULAR,KYC_UPDATE,True,False,6,21,7,4,Used the digital self-service option and saved a long wait.
+VIS_0416,2026-12-12T12:00:00,BR_01,CUST_173,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,4,34,3,1,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0417,2026-12-12T12:30:00,BR_03,CUST_036,REGULAR,PASSBOOK_CHEQUE,True,True,5,12,8,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0418,2026-12-12T12:30:00,BR_02,CUST_009,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,6,8,2,5,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0419,2026-12-12T12:30:00,BR_02,CUST_046,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,6,15,5,4,Clean branch and polite counter staff.
+VIS_0420,2026-12-12T12:30:00,BR_02,CUST_032,REGULAR,LOAN_WEALTH,False,True,5,5,22,5,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0421,2026-12-12T12:30:00,BR_01,CUST_130,REGULAR,KYC_UPDATE,True,True,7,11,9,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0422,2026-12-12T12:30:00,BR_03,CUST_169,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,5,22,4,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0423,2026-12-12T13:00:00,BR_01,CUST_234,REGULAR,ACCOUNT_ENQUIRY,True,False,6,38,6,1,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0424,2026-12-12T13:00:00,BR_01,CUST_153,REGULAR,FRAUD_DISPUTE,False,False,6,41,16,2,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0425,2026-12-12T13:30:00,BR_02,CUST_046,REGULAR,ACCOUNT_ENQUIRY,True,False,6,12,5,5,Quick teller service and clear queue display.
+VIS_0426,2026-12-12T13:30:00,BR_03,CUST_094,REGULAR,PASSBOOK_CHEQUE,True,True,6,24,5,4,Priority loan advisor was helpful and well prepared.
+VIS_0427,2026-12-12T13:30:00,BR_02,CUST_206,VIP,PASSBOOK_CHEQUE,True,True,4,11,7,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0428,2026-12-12T13:30:00,BR_02,CUST_249,REGULAR,LOAN_WEALTH,False,False,6,8,25,5,Clean branch and polite counter staff.
+VIS_0429,2026-12-12T14:00:00,BR_01,CUST_054,REGULAR,ACCOUNT_ENQUIRY,True,False,7,38,9,2,Had to wait 40 minutes just to update my phone number.
+VIS_0430,2026-12-12T14:00:00,BR_03,CUST_249,REGULAR,ACCOUNT_ENQUIRY,True,False,7,16,8,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0431,2026-12-12T14:00:00,BR_03,CUST_082,REGULAR,PASSBOOK_CHEQUE,True,False,7,22,7,4,Quick teller service and clear queue display.
+VIS_0432,2026-12-12T14:30:00,BR_01,CUST_154,SENIOR,PASSBOOK_CHEQUE,True,False,5,53,5,1,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0433,2026-12-12T14:30:00,BR_01,CUST_203,REGULAR,ACCOUNT_ENQUIRY,True,False,7,30,3,1,Priority desk had a 25 minute wait for loan documentation.
+VIS_0434,2026-12-12T14:30:00,BR_03,CUST_239,SENIOR,PASSBOOK_CHEQUE,True,False,4,39,7,2,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0435,2026-12-12T15:00:00,BR_01,CUST_071,REGULAR,LOAN_WEALTH,False,True,4,20,20,4,Priority loan advisor was helpful and well prepared.
+VIS_0436,2026-12-12T15:30:00,BR_02,CUST_191,REGULAR,KYC_UPDATE,True,False,7,11,10,5,Quick teller service and clear queue display.
+VIS_0437,2026-12-12T15:30:00,BR_01,CUST_065,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,4,35,7,2,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0438,2026-12-12T15:30:00,BR_02,CUST_053,REGULAR,KYC_UPDATE,False,False,6,4,8,4,Priority loan advisor was helpful and well prepared.
+VIS_0439,2026-12-12T15:30:00,BR_01,CUST_093,REGULAR,LOAN_WEALTH,False,True,7,15,18,2,Had to wait 40 minutes just to update my phone number.
+VIS_0440,2026-12-12T16:00:00,BR_02,CUST_249,SENIOR,KYC_UPDATE,True,False,5,4,8,5,Used the digital self-service option and saved a long wait.
+VIS_0441,2026-12-13T09:00:00,BR_01,CUST_174,REGULAR,KYC_UPDATE,False,False,5,22,13,4,Used the digital self-service option and saved a long wait.
+VIS_0442,2026-12-13T09:00:00,BR_01,CUST_213,REGULAR,KYC_UPDATE,True,False,4,38,6,1,Too many people waiting just for passbook printing.
+VIS_0443,2026-12-13T09:00:00,BR_03,CUST_112,REGULAR,ACCOUNT_ENQUIRY,True,True,7,3,6,5,Clean branch and polite counter staff.
+VIS_0444,2026-12-13T09:30:00,BR_01,CUST_031,REGULAR,KYC_UPDATE,False,False,5,24,11,2,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0445,2026-12-13T10:00:00,BR_03,CUST_045,SENIOR,PASSBOOK_CHEQUE,True,False,6,21,7,4,Priority loan advisor was helpful and well prepared.
+VIS_0446,2026-12-13T10:30:00,BR_01,CUST_170,REGULAR,ACCOUNT_ENQUIRY,True,False,4,48,6,1,Routine cheque book and address update visitors blocked the main line.
+VIS_0447,2026-12-13T10:30:00,BR_03,CUST_119,REGULAR,ACCOUNT_ENQUIRY,True,False,4,26,6,2,Too many people waiting just for passbook printing.
+VIS_0448,2026-12-13T10:30:00,BR_03,CUST_159,SENIOR,KYC_UPDATE,True,True,6,7,10,5,Quick teller service and clear queue display.
+VIS_0449,2026-12-13T10:30:00,BR_03,CUST_049,REGULAR,KYC_UPDATE,True,False,4,22,10,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0450,2026-12-13T10:30:00,BR_02,CUST_158,SENIOR,KYC_UPDATE,True,False,5,8,7,5,Used the digital self-service option and saved a long wait.
+VIS_0451,2026-12-13T10:30:00,BR_01,CUST_163,REGULAR,ACCOUNT_ENQUIRY,True,False,5,26,9,3,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0452,2026-12-13T11:00:00,BR_02,CUST_001,REGULAR,PASSBOOK_CHEQUE,True,False,6,7,5,4,Quick teller service and clear queue display.
+VIS_0453,2026-12-13T12:00:00,BR_03,CUST_107,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,4,33,5,2,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0454,2026-12-13T12:00:00,BR_01,CUST_007,REGULAR,ACCOUNT_ENQUIRY,True,False,7,30,5,2,Had to wait 40 minutes just to update my phone number.
+VIS_0455,2026-12-13T12:00:00,BR_02,CUST_201,REGULAR,PASSBOOK_CHEQUE,True,False,8,14,3,5,Priority loan advisor was helpful and well prepared.
+VIS_0456,2026-12-13T13:00:00,BR_02,CUST_132,SENIOR,LOAN_WEALTH,False,False,7,14,13,5,Quick teller service and clear queue display.
+VIS_0457,2026-12-13T13:00:00,BR_01,CUST_061,SENIOR,LOAN_WEALTH,False,False,5,35,21,1,Too many people waiting just for passbook printing.
+VIS_0458,2026-12-13T13:00:00,BR_01,CUST_132,REGULAR,KYC_UPDATE,False,False,5,43,10,2,Too many people waiting just for passbook printing.
+VIS_0459,2026-12-13T13:00:00,BR_03,CUST_065,VIP,KYC_UPDATE,False,True,4,32,6,1,Priority desk had a 25 minute wait for loan documentation.
+VIS_0460,2026-12-13T13:00:00,BR_02,CUST_065,REGULAR,ACCOUNT_ENQUIRY,True,False,8,13,6,5,Priority loan advisor was helpful and well prepared.
+VIS_0461,2026-12-13T13:00:00,BR_03,CUST_216,REGULAR,KYC_UPDATE,False,False,5,32,10,1,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0462,2026-12-13T13:00:00,BR_02,CUST_099,VIP,KYC_UPDATE,False,False,6,3,8,4,Priority loan advisor was helpful and well prepared.
+VIS_0463,2026-12-13T13:30:00,BR_01,CUST_153,VIP,FRAUD_DISPUTE,False,False,6,37,22,2,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0464,2026-12-13T13:30:00,BR_01,CUST_236,REGULAR,ACCOUNT_ENQUIRY,True,False,4,50,9,3,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0465,2026-12-13T13:30:00,BR_01,CUST_050,SENIOR,PASSBOOK_CHEQUE,True,False,7,35,4,1,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0466,2026-12-13T13:30:00,BR_03,CUST_067,REGULAR,KYC_UPDATE,False,False,4,36,10,3,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0467,2026-12-13T13:30:00,BR_01,CUST_101,REGULAR,FRAUD_DISPUTE,False,False,6,33,19,2,Had to wait 40 minutes just to update my phone number.
+VIS_0468,2026-12-13T14:00:00,BR_01,CUST_182,REGULAR,PASSBOOK_CHEQUE,True,True,6,27,8,2,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0469,2026-12-13T14:00:00,BR_01,CUST_006,REGULAR,PASSBOOK_CHEQUE,True,False,4,52,6,1,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0470,2026-12-13T15:00:00,BR_01,CUST_111,VIP,PASSBOOK_CHEQUE,True,False,5,33,5,2,Only one counter open during lunch rush and queue barely moved.
+VIS_0471,2026-12-13T15:00:00,BR_03,CUST_054,SENIOR,ACCOUNT_ENQUIRY,True,False,6,26,7,2,Priority desk had a 25 minute wait for loan documentation.
+VIS_0472,2026-12-13T15:00:00,BR_03,CUST_102,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,6,13,7,4,Clean branch and polite counter staff.
+VIS_0473,2026-12-13T15:00:00,BR_02,CUST_105,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,7,6,4,5,Quick teller service and clear queue display.
+VIS_0474,2026-12-13T15:00:00,BR_03,CUST_246,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,5,22,5,4,Quick teller service and clear queue display.
+VIS_0475,2026-12-13T15:30:00,BR_03,CUST_138,REGULAR,PASSBOOK_CHEQUE,True,False,7,16,3,3,Priority desk had a 25 minute wait for loan documentation.
+VIS_0476,2026-12-13T15:30:00,BR_01,CUST_087,REGULAR,PASSBOOK_CHEQUE,True,False,5,26,5,3,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0477,2026-12-13T15:30:00,BR_03,CUST_149,REGULAR,LOAN_WEALTH,False,True,6,8,21,5,Clean branch and polite counter staff.
+VIS_0478,2026-12-13T16:00:00,BR_02,CUST_188,REGULAR,KYC_UPDATE,True,True,6,9,12,4,Quick teller service and clear queue display.
+VIS_0479,2026-12-13T16:30:00,BR_03,CUST_120,REGULAR,PASSBOOK_CHEQUE,True,False,6,22,8,3,Priority desk had a 25 minute wait for loan documentation.
+VIS_0480,2026-12-13T16:30:00,BR_01,CUST_143,REGULAR,PASSBOOK_CHEQUE,True,False,4,38,7,2,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0481,2026-12-14T09:30:00,BR_02,CUST_144,SENIOR,PASSBOOK_CHEQUE,True,True,5,12,6,4,Quick teller service and clear queue display.
+VIS_0482,2026-12-14T09:30:00,BR_02,CUST_168,VIP,PASSBOOK_CHEQUE,True,False,6,15,7,2,Too many people waiting just for passbook printing.
+VIS_0483,2026-12-14T10:00:00,BR_03,CUST_244,REGULAR,KYC_UPDATE,False,False,6,23,9,3,Too many people waiting just for passbook printing.
+VIS_0484,2026-12-14T10:00:00,BR_01,CUST_156,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,5,39,2,2,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0485,2026-12-14T10:30:00,BR_01,CUST_248,SENIOR,CASH_DEPOSIT_WITHDRAWAL,False,False,4,38,7,1,Routine cheque book and address update visitors blocked the main line.
+VIS_0486,2026-12-14T10:30:00,BR_01,CUST_095,REGULAR,LOAN_WEALTH,False,False,5,30,15,3,Routine cheque book and address update visitors blocked the main line.
+VIS_0487,2026-12-14T10:30:00,BR_03,CUST_034,REGULAR,KYC_UPDATE,True,True,7,20,7,2,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0488,2026-12-14T10:30:00,BR_03,CUST_156,VIP,PASSBOOK_CHEQUE,True,True,7,18,3,4,Priority loan advisor was helpful and well prepared.
+VIS_0489,2026-12-14T11:00:00,BR_01,CUST_100,REGULAR,PASSBOOK_CHEQUE,True,False,5,33,8,3,Had to wait 40 minutes just to update my phone number.
+VIS_0490,2026-12-14T11:00:00,BR_02,CUST_111,SENIOR,ACCOUNT_ENQUIRY,True,False,8,16,4,2,Too many people waiting just for passbook printing.
+VIS_0491,2026-12-14T11:00:00,BR_02,CUST_156,REGULAR,KYC_UPDATE,False,True,5,7,12,4,Quick teller service and clear queue display.
+VIS_0492,2026-12-14T11:30:00,BR_01,CUST_061,REGULAR,KYC_UPDATE,True,True,5,32,8,1,Routine cheque book and address update visitors blocked the main line.
+VIS_0493,2026-12-14T11:30:00,BR_01,CUST_064,REGULAR,KYC_UPDATE,False,False,6,34,8,1,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0494,2026-12-14T12:00:00,BR_01,CUST_034,REGULAR,LOAN_WEALTH,False,False,5,32,19,1,Priority desk had a 25 minute wait for loan documentation.
+VIS_0495,2026-12-14T12:00:00,BR_01,CUST_058,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,4,50,6,1,Only one counter open during lunch rush and queue barely moved.
+VIS_0496,2026-12-14T12:00:00,BR_01,CUST_208,REGULAR,PASSBOOK_CHEQUE,True,False,7,28,4,1,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0497,2026-12-14T12:00:00,BR_03,CUST_212,SENIOR,KYC_UPDATE,True,False,4,34,8,2,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0498,2026-12-14T12:00:00,BR_03,CUST_092,SENIOR,ACCOUNT_ENQUIRY,True,False,4,35,6,1,Counter 3 scanner froze twice while waiting 35 minutes.
+VIS_0499,2026-12-14T12:00:00,BR_01,CUST_232,SENIOR,KYC_UPDATE,False,False,7,22,10,4,Priority loan advisor was helpful and well prepared.
+VIS_0500,2026-12-14T12:30:00,BR_01,CUST_178,REGULAR,ACCOUNT_ENQUIRY,True,False,4,43,5,1,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0501,2026-12-14T12:30:00,BR_02,CUST_127,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,6,11,7,5,Used the digital self-service option and saved a long wait.
+VIS_0502,2026-12-14T12:30:00,BR_01,CUST_031,REGULAR,ACCOUNT_ENQUIRY,True,False,4,41,6,1,Priority desk had a 25 minute wait for loan documentation.
+VIS_0503,2026-12-14T13:00:00,BR_02,CUST_232,REGULAR,KYC_UPDATE,False,False,6,19,12,3,Only one counter open during lunch rush and queue barely moved.
+VIS_0504,2026-12-14T13:00:00,BR_02,CUST_081,SENIOR,ACCOUNT_ENQUIRY,True,False,6,21,5,4,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0505,2026-12-14T13:30:00,BR_03,CUST_150,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,4,46,6,1,Too many people waiting just for passbook printing.
+VIS_0506,2026-12-14T13:30:00,BR_01,CUST_073,REGULAR,PASSBOOK_CHEQUE,True,False,4,58,3,3,Had to wait 40 minutes just to update my phone number.
+VIS_0507,2026-12-14T14:00:00,BR_03,CUST_131,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,7,27,2,4,Used the digital self-service option and saved a long wait.
+VIS_0508,2026-12-14T14:00:00,BR_03,CUST_240,REGULAR,KYC_UPDATE,True,False,7,29,13,2,Had to wait 40 minutes just to update my phone number.
+VIS_0509,2026-12-14T14:00:00,BR_03,CUST_195,REGULAR,PASSBOOK_CHEQUE,True,False,6,27,3,3,Routine cheque book and address update visitors blocked the main line.
+VIS_0510,2026-12-14T14:00:00,BR_02,CUST_008,REGULAR,ACCOUNT_ENQUIRY,True,False,6,14,5,4,Clean branch and polite counter staff.
+VIS_0511,2026-12-14T14:30:00,BR_02,CUST_057,REGULAR,KYC_UPDATE,True,False,8,5,10,4,Quick teller service and clear queue display.
+VIS_0512,2026-12-14T14:30:00,BR_01,CUST_144,REGULAR,PASSBOOK_CHEQUE,True,False,4,58,4,3,Priority desk had a 25 minute wait for loan documentation.
+VIS_0513,2026-12-14T14:30:00,BR_01,CUST_231,REGULAR,KYC_UPDATE,False,False,6,50,13,2,Priority desk had a 25 minute wait for loan documentation.
+VIS_0514,2026-12-14T15:00:00,BR_02,CUST_228,REGULAR,KYC_UPDATE,True,True,8,3,14,5,Staff handled my transaction smoothly in under 10 minutes.
+VIS_0515,2026-12-14T15:00:00,BR_01,CUST_201,REGULAR,KYC_UPDATE,False,False,4,49,14,3,KYC biometric scanner was slow and line did not move for 30 mins.
+VIS_0516,2026-12-14T15:00:00,BR_02,CUST_070,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,True,6,13,5,4,Clean branch and polite counter staff.
+VIS_0517,2026-12-14T15:00:00,BR_03,CUST_039,REGULAR,PASSBOOK_CHEQUE,True,False,6,24,4,4,Clean branch and polite counter staff.
+VIS_0518,2026-12-14T15:30:00,BR_01,CUST_069,VIP,KYC_UPDATE,True,False,4,44,14,2,Counter 2 staff seemed overwhelmed with balance and statement requests.
+VIS_0519,2026-12-14T16:00:00,BR_02,CUST_189,REGULAR,CASH_DEPOSIT_WITHDRAWAL,False,False,6,12,5,5,Quick teller service and clear queue display.
+VIS_0520,2026-12-14T16:30:00,BR_03,CUST_233,SENIOR,KYC_UPDATE,True,True,6,13,8,5,Clean branch and polite counter staff.
